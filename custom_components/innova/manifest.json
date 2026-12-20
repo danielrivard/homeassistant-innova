@@ -12,7 +12,7 @@
     "innova"
   ],
   "requirements": [
-    "innova-controls==2.2.3"
+    "innova-controls==2.3.0"
   ],
-  "version": "1.5.3"
+  "version": "1.5.4"
 }
